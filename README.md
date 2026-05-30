@@ -22,6 +22,7 @@ déclenche tout seul quand le contexte de ta demande correspond à sa descriptio
 | **pr-description** | Rédiger une description de Pull Request depuis le diff |
 | **debug-error** | Diagnostiquer une erreur / stacktrace |
 | **dependency-audit** | Auditer les dépendances (vulnérabilités, obsolètes) |
+| **ui-design** | Concevoir/améliorer une UI moderne (couleurs, typo, espacement, a11y) |
 
 ## Installation
 
